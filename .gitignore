@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+.puppeteer-cache/
+.chrome-test/
+.hyperframes-config/
+.env
+media/
+renders/
+projects/
+assets/
+*.log
+.DS_Store

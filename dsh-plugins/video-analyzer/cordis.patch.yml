@@ -1,0 +1,15 @@
+- insert:
+    - id: mcp-video-analyzer
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: video-analyzer
+        transport: stdio
+        command: /Users/harshjani/.local/bin/uvx
+        args:
+          - '--from'
+          - 'vidlens'
+          - 'video-analyzer-mcp'
+        env:
+          PATH: /Users/harshjani/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin
+        startupTimeoutMs: 180000
+        failOnStartupError: false

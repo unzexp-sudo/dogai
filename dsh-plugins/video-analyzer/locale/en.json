@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Video analyzer (watch reels)",
+    "description": "Downloads a shared Instagram Reel, YouTube Short, X, or TikTok link locally, transcribes its speech, and captures keyframes so the agent can watch it and recreate the script with your assets."
+  }
+}
